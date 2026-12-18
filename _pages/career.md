@@ -31,6 +31,18 @@ author_profile: true
         <p class="career-node__date">2026</p>
       </article>
     </div>
+
+    <div class="career-branches career-branches--right" aria-label="Concurrent advisory role">
+      <article class="career-node career-node--branch" aria-label="BiomeQ, Principal Technical Advisor, 2026-present">
+        <h3 class="career-node__logo-heading">
+          <a class="career-node__logo-link career-node__logo-link--branch" href="https://biomeq.life/" target="_blank" rel="noopener noreferrer" aria-label="Visit BiomeQ (opens in a new tab)">
+            <img class="career-node__logo career-node__logo--biomeq" style="width: 90px; height: auto;" src="{{ '/images/logos/BiomeQ.png' | relative_url }}" alt="BiomeQ">
+          </a>
+        </h3>
+        <p class="career-node__role">Principal Technical Advisor</p>
+        <p class="career-node__date">2026-present</p>
+      </article>
+    </div>
   </section>
 
   <section class="career-era career-era--transition" aria-label="Roles beginning around the post-PhD transition">
