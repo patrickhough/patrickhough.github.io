@@ -5,18 +5,44 @@ permalink: /service/
 author_profile: true
 ---
 
+While the following activities are voluntary, I strongly believe in contributing to the cryptographic research community in ways that sustain the quality and openness from which I and so many others have benefited. It is also self-evident that these collective contributions are what allow the direction of research to evolve independently of commercial or political pressures.
+
 ## Program Committees and Editoral Boards
 
 **[12th Workshop on Encrypted Computing & Applied Homomorphic Cryptography (WAHC 2024)](https://homomorphicencryption.org/wahc-2024/)**
 
 ## Reviewer
 
-- EUROCRYPT
-- CRYPTO
-- ACM CCS
-- PKC
-- CANS
-- SAC
+<style>
+.reviewer-grid {
+  display: grid;
+  grid-template-rows: repeat(3, auto);
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  column-gap: 1.5rem;
+  row-gap: 0.3rem;
+}
+
+.reviewer-grid li {
+  margin-bottom: 0;
+}
+
+@media (max-width: 600px) {
+  .reviewer-grid {
+    display: block;
+  }
+}
+</style>
+
+<ul class="reviewer-grid">
+  <li>EUROCRYPT</li>
+  <li>CRYPTO</li>
+  <li>ACM CCS</li>
+  <li>PKC</li>
+  <li>CANS</li>
+  <li>SAC</li>
+  <li>ACNS</li>
+</ul>
 
 ## Community
 

@@ -12,7 +12,7 @@ My research develops cryptographic protocols that remain secure in a post-quantu
 
 ## Projects
 
-I am the lead researcher on [SCANDIUM](https://www.unibw.de/code-en/research/projects/scandium), a ZITiS-funded project investigating privacy-preserving cooperation between German law-enforcement agencies. The project develops secure multiparty computation techniques for detecting overlaps in confidential datasets without revealing the underlying data, helping reduce duplicated investigative work.
+I am the lead researcher on [SCANDIUM](https://www.unibw.de/code-en/research/projects/scandium), a [ZITiS](https://www.zitis.bund.de/DE/Home/home_node.html)-funded project investigating privacy-preserving cooperation between German law-enforcement agencies. The project develops secure multiparty computation techniques for detecting overlaps in confidential datasets without revealing the underlying data, helping reduce duplicated investigative work.
 
 I am a collaborator on [PiQASO](https://www.unibw.de/pacy/research/projects/piqaso) (Post-Quantum Cryptography As-a-Service for Common Transmission Systems and Infrastructures), an EU Digital Europe project developing deployable post-quantum cryptographic services for existing systems and infrastructures. PACY contributes to the design of PQC service abstractions, post-quantum encryption, and associated key-management approaches.
 
